@@ -1,4 +1,4 @@
-FROM dunglas/frankenphp:1.13-php8.5-trixie
+FROM dunglas/frankenphp:1.14-php8.6-trixie
 
 ENV SERVER_NAME=:80
 
